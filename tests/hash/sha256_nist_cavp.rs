@@ -1,0 +1,12 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+use crate::hash::sha_nist_cavp_runner;
+
+#[test]
+fn test_nist_cavp_long_msg() {
+    sha_nist_cavp_runner("./tests/test_data/third_party/nist/SHA2/SHA256LongMsg.rsp");
+}
+
+#[test]
+fn test_nist_cavp_short_msg() {
+    sha_nist_cavp_runner("./tests/test_data/third_party/nist/SHA2/SHA256ShortMsg.rsp");
+}
